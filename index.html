@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexora | Modern Digital Solutions</title>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================= -->
+  <!-- THEME TOGGLE (CSS-only)
+       This checkbox is never shown to the user. Because it sits as the
+       very first element in <body>, every section after it is a "sibling"
+       in CSS terms. That lets us style the whole page based on whether
+       this checkbox is checked or not, using only the ~ selector.
+       No JavaScript is used, just the :checked pseudo-class. -->
+  <!-- ============================= -->
+  <input type="checkbox" id="theme-toggle" class="theme-toggle-input" />
+
+  <!-- ============================= -->
+  <!-- NAVBAR SECTION -->
+  <!-- ============================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+
+      <!-- Logo + Company Name -->
+      <a href="#home" class="navbar__logo">
+        <img src="https://picsum.photos/id/1005/60/60" alt="Nexora Logo" class="navbar__logo-img" />
+        <span class="navbar__logo-text">Nexora</span>
+      </a>
+
+      <!-- Mobile Menu Checkbox (hidden, drives the hamburger button).
+           It must sit here, as a direct sibling of <nav class="navbar__nav">,
+           so the CSS "~" selector below can show/hide the menu. -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" />
+
+      <!-- Navbar Action Buttons: Theme Toggle + Mobile Menu Toggle -->
+      <div class="navbar__actions">
+
+        <!-- Dark / Light Mode Button
+             This <label> is linked to the #theme-toggle checkbox above
+             using the "for" attribute. Clicking the label toggles the
+             checkbox with zero JavaScript. -->
+        <label for="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark mode">
+          <i class="fa-solid fa-moon theme-toggle-icon theme-toggle-icon--dark"></i>
+          <i class="fa-solid fa-sun theme-toggle-icon theme-toggle-icon--light"></i>
+        </label>
+
+        <!-- Hamburger Button (visible on mobile only) -->
+        <label for="nav-toggle" class="nav-toggle-btn" aria-label="Toggle menu">
+          <i class="fa-solid fa-bars"></i>
+        </label>
+
+      </div>
+
+      <!-- Navigation Links -->
+      <nav class="navbar__nav">
+        <ul class="navbar__list">
+          <li class="navbar__item">
+            <a href="#home" class="navbar__link"><i class="fa-solid fa-house"></i> Home</a>
+          </li>
+          <li class="navbar__item">
+            <a href="#about" class="navbar__link"><i class="fa-solid fa-circle-info"></i> About</a>
+          </li>
+          <li class="navbar__item">
+            <a href="#services" class="navbar__link"><i class="fa-solid fa-briefcase"></i> Services</a>
+          </li>
+          <li class="navbar__item">
+            <a href="#contact" class="navbar__link"><i class="fa-solid fa-envelope"></i> Contact</a>
+          </li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ============================= -->
+  <!-- HERO SECTION -->
+  <!-- ============================= -->
+  <section class="hero" id="home">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <h1 class="hero__title">Build Your Digital Future With Nexora</h1>
+      <p class="hero__desc">
+        We design and develop modern websites, apps, and digital experiences
+        that help your business grow faster and smarter.
+      </p>
+      <a href="#services" class="btn btn--primary hero__btn">Get Started</a>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- ABOUT SECTION -->
+  <!-- ============================= -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+
+      <!-- About Image -->
+      <div class="about__image-wrap">
+        <img src="https://picsum.photos/id/180/700/500" alt="About Nexora" class="about__image" />
+      </div>
+
+      <!-- About Text -->
+      <div class="about__text">
+        <span class="section-tag">About Us</span>
+        <h2 class="section-title">We Turn Ideas Into Powerful Digital Products</h2>
+        <p class="section-desc">
+          Nexora is a team of passionate designers and developers dedicated to
+          crafting clean, modern, and high-performing digital experiences.
+          From strategy to launch, we partner with businesses to build
+          products that customers love and that drive real results.
+        </p>
+        <a href="#services" class="btn btn--outline">Learn More</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- SERVICES SECTION -->
+  <!-- ============================= -->
+  <section class="services" id="services">
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="section-tag">Our Services</span>
+        <h2 class="section-title">What We Offer</h2>
+        <p class="section-desc">
+          Explore the core services we provide to help your brand stand out
+          and perform better online.
+        </p>
+      </div>
+
+      <div class="services__grid">
+
+        <!-- Service Card 1 -->
+        <div class="card">
+          <div class="card__img-wrap">
+            <img src="https://picsum.photos/id/60/500/350" alt="Web Design" class="card__img" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Web Design</h3>
+            <p class="card__desc">
+              We craft beautiful, responsive websites tailored to your brand
+              and built to convert visitors into customers.
+            </p>
+            <a href="#contact" class="btn btn--primary card__btn">Read More</a>
+          </div>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="card">
+          <div class="card__img-wrap">
+            <img src="https://picsum.photos/id/119/500/350" alt="App Development" class="card__img" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">App Development</h3>
+            <p class="card__desc">
+              We build fast, reliable mobile and web applications designed
+              around your users and your business goals.
+            </p>
+            <a href="#contact" class="btn btn--primary card__btn">Read More</a>
+          </div>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="card">
+          <div class="card__img-wrap">
+            <img src="https://picsum.photos/id/48/500/350" alt="Digital Marketing" class="card__img" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Digital Marketing</h3>
+            <p class="card__desc">
+              We help you reach the right audience with data-driven marketing
+              strategies that grow your brand online.
+            </p>
+            <a href="#contact" class="btn btn--primary card__btn">Read More</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- CONTACT SECTION -->
+  <!-- ============================= -->
+  <section class="contact" id="contact">
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="section-tag">Contact Us</span>
+        <h2 class="section-title">Let's Start a Conversation</h2>
+        <p class="section-desc">
+          Have a project in mind? Fill out the form below and our team will
+          get back to you as soon as possible.
+        </p>
+      </div>
+
+      <div class="contact__card">
+        <form class="contact__form">
+
+          <div class="form-group">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" id="name" class="form-input" placeholder="Your full name" />
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" id="email" class="form-input" placeholder="Your email address" />
+          </div>
+
+          <div class="form-group">
+            <label for="subject" class="form-label">Subject</label>
+            <input type="text" id="subject" class="form-input" placeholder="Subject of your message" />
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" class="form-input form-textarea" rows="5" placeholder="Write your message here..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary contact__submit">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- FOOTER SECTION -->
+  <!-- ============================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <!-- Footer Logo -->
+      <div class="footer__logo">
+        <img src="https://picsum.photos/id/1005/50/50" alt="Nexora Logo" class="footer__logo-img" />
+        <span class="footer__logo-text">Nexora</span>
+      </div>
+
+      <!-- Social Icons -->
+      <div class="footer__socials">
+        <a href="#" class="footer__social-link"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="footer__social-link"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" class="footer__social-link"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="footer__social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+
+      <!-- Copyright -->
+      <p class="footer__copy">&copy; 2026 Nexora. All rights reserved.</p>
+
+    </div>
+  </footer>
+
+</body>
+</html>
